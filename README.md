@@ -13,8 +13,9 @@ it into a real video file. Works for landscape (YouTube) and vertical
 
 ## Install in Gemini (free app or web, one time)
 
-1. Download `stickman-studio.zip` from this repo's Releases (or zip this
-   folder yourself).
+1. Download `stickman-studio.zip` from this repo (open the zip file above and hit
+   Download). It holds the full skill: SKILL.md, player engine, references, scripts,
+   examples.
 2. In Gemini: open the skills manager (Gem Apps/skills), choose
    "Upload a skill", and select the zip. (Gemini supports zip uploads up to
    100MB; this one is tiny.)
